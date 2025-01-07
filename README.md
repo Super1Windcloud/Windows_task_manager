@@ -5,7 +5,7 @@
  
 
 
-## 安装PE 
+## 安装PE从 Release 处 
 
 ## 从源码构建 
 ```shell

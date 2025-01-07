@@ -41,11 +41,11 @@ import {useSearchStore} from "../store/SearchResult.ts";
 import ContextMenu from "@imengyu/vue3-context-menu";
 
 
-const processBinName = ref<String[]>([]);
-const processPids = ref<Number[]>([]);
-const pidsCpuUsage = ref<Number[]>([]);
-const processMemoryUsage = ref<Number[]>([]);
-const processBinPath = ref<String[]>([]);
+const processBinName = ref<string[]>([]);
+const processPids = ref<number[]>([]);
+const pidsCpuUsage = ref<number[]>([]);
+const processMemoryUsage = ref<number[]>([]);
+const processBinPath = ref<string[]>([]);
 const isSearchHasResult = ref(false)
 
 
@@ -139,7 +139,7 @@ export default {
 // 定义 intervalId
     const intervalId = ref<number | null>(null);
 
-    function searchHandleProcess(searchValue: String) {
+    function searchHandleProcess(searchValue: string) {
       processList.value = temp.value;
       console.log( "start  searchHandleProcess ", searchValue)
       if (searchValue !== null && searchValue !== undefined && searchValue.trim() !== '') {
@@ -170,10 +170,10 @@ export default {
       temp.value = processList.value;
     };
     const totalCpuRate = computed(() => {
-      return pidsCpuUsage.value?.reduce((acc :Number, cur :Number) => acc + cur, 0).toFixed(2)
+      return pidsCpuUsage.value?.reduce((acc , cur ) => acc + cur, 0).toFixed(2)
     })
     const totalMemoryRate = computed(() => {
-      return processMemoryUsage.value?.reduce((acc:Number, cur :Number) => acc + cur, 0).toFixed(2);
+      return processMemoryUsage.value?.reduce((acc, cur ) => acc + cur, 0).toFixed(2);
     })
     function startInterval() {
       if (intervalId.value === null) {
