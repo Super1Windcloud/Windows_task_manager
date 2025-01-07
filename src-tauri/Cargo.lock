@@ -3928,26 +3928,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tauri_demo"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "gif",
- "pelite",
- "serde",
- "serde_json",
- "sysinfo",
- "systemstat",
- "tauri",
- "tauri-build",
- "tauri-plugin-opener",
- "winapi",
- "window-vibrancy",
- "windows 0.58.0",
- "windows-sys 0.59.0",
-]
-
-[[package]]
 name = "tempfile"
 version = "3.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4947,6 +4927,26 @@ name = "windows_i686_msvc"
 version = "0.52.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "240948bc05c5e7c6dabba28bf89d89ffce3e303022809e73deaefe4f6ec56c66"
+
+[[package]]
+name = "windows_process_manager"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "gif",
+ "pelite",
+ "serde",
+ "serde_json",
+ "sysinfo",
+ "systemstat",
+ "tauri",
+ "tauri-build",
+ "tauri-plugin-opener",
+ "winapi",
+ "window-vibrancy",
+ "windows 0.58.0",
+ "windows-sys 0.59.0",
+]
 
 [[package]]
 name = "windows_x86_64_gnu"

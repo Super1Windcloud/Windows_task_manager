@@ -1,14 +1,14 @@
 [package]
-name = "tauri_demo"
+name = "windows_process_manager"
 version = "0.1.0"
-description = "A Tauri  demo App"
+description = "windows process manager"
 authors = ["superwindcloud"]
 edition = "2021"
 
 
 
 [[bin]]
-name = "tauri_demo"
+name = "windows_process_manager"
 path = "src/main.rs"
 
 
