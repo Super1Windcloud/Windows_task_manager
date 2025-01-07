@@ -1,0 +1,67 @@
+[package]
+name = "tauri_demo"
+version = "0.1.0"
+description = "A Tauri  demo App"
+authors = ["superwindcloud"]
+edition = "2021"
+
+
+
+[[bin]]
+name = "tauri_demo"
+path = "src/main.rs"
+
+
+[lib]
+name = "tauri_demo_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["macos-private-api", "devtools"] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+window-vibrancy = "0.5.2"
+sysinfo = "0.33.1"
+gif = { version = "0.13.1", optional = true  }
+anyhow = "1.0.95"
+windows-sys = { version = "0.59.0",features = [
+    "Win32_Security",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging"
+] }
+
+systemstat =  { version = "0.2.4" , optional = true }
+pelite = "0.10.0"
+winapi =  { version = "0.3.9", features = ["processthreadsapi", "psapi", "winnt", "winver"] }
+windows =  {version = "0.58.0" ,  features = ["Win32_Storage_FileSystem", "Win32_System_SystemInformation", "Win32_Foundation"] }
+
+
+[profile.dev]
+strip = "debuginfo"
+opt-level = 0
+debug = false
+lto = false
+overflow-checks = true
+panic = "abort"
+incremental = true
+codegen-units = 256
+debug-assertions = true
+rpath = false
+
+[profile.release]
+debug = false
+lto = true   # 链接时间优化,如果 codegen 单位为 1 或opt-level为 0，则不执行 LTO。
+panic = "abort"
+opt-level = 3
+strip = "symbols"
+codegen-units = 16   # 编译单元数量
+incremental = false
+debug-assertions = false
+overflow-checks = false
+rpath = false   # 关闭运行时路径
+
+
