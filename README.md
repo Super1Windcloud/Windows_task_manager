@@ -14,5 +14,6 @@ pnpm install && pnpm tauri-build
 ```
 
 
+![img.png](img.png)
 
 
