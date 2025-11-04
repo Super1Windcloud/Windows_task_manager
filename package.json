@@ -6,6 +6,7 @@
   "author": {
     "name": "superwindcloud"
   },
+  "homepage": "https://github.com/Super1WindCloud",
   "scripts": {
     "test": "jest",
     "dev": "vite",
@@ -14,8 +15,7 @@
     "tauri": "tauri",
     "parallel": "pnpm run --parallel dev tauri- dev",
     "td": "tauri dev ",
-    "simple-build": "vite build",
-    "tauri-build": "tauri build",
+    "tb": "tauri build",
     "start": "concurrently \"pnpm dev\" \"pnpm tauri-dev\"",
     "clean": "npx rimraf node_modules && cd src-tauri && cargo clean"
   },
