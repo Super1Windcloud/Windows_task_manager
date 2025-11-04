@@ -18,8 +18,9 @@
         </td>
       </tr>
       <tr v-else
-          v-for="process in processList" :key="process.pid"   @contextmenu="onContextMenu($event ,process)">
-        <td>{{ process.pid }}</td>
+          v-for="process in processList" :key="process.pid"     style="cursor : pointer ; :hover = {background-color: deeppink}"
+          @contextmenu="onContextMenu($event ,process)">
+        <td >{{ process.pid }}</td>
         <td>{{ process.binName }}</td>
         <td>{{ process.cpuUsage }}%</td>
         <td>{{ process.memoryUsage }}%</td>

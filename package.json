@@ -13,10 +13,11 @@
     "preview": "vite preview",
     "tauri": "tauri",
     "parallel": "pnpm run --parallel dev tauri- dev",
-    "tauri-dev": "tauri dev ",
-    "simple-build" : "vite build",
+    "td": "tauri dev ",
+    "simple-build": "vite build",
     "tauri-build": "tauri build",
-    "start": "concurrently \"pnpm dev\" \"pnpm tauri-dev\""
+    "start": "concurrently \"pnpm dev\" \"pnpm tauri-dev\"",
+    "clean": "npx rimraf node_modules && cd src-tauri && cargo clean"
   },
   "dependencies": {
     "@faker-js/faker": "^9.3.0",
